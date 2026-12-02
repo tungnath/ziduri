@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img">
+  <title>FlyDiff</title>
+  <desc>Green FlyDiff mark with an F and side-by-side comparison shape.</desc>
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="#0f7350"/>
+  <path fill="#fff" fill-rule="evenodd" d="M75 108V88c0-26 14-40 39-40h13v27h-11c-10 0-14 5-14 16v17h26v27h-26v68H75v-68H53v-27zm117-59h26v154h-25v-10c-8 8-16 12-29 12-26 0-42-21-42-50 0-31 18-51 44-51 11 0 19 3 26 11zm-22 81c-14 0-22 10-22 25 0 16 8 25 22 25 15 0 23-10 23-25s-8-25-23-25z"/>
+</svg>

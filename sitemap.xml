@@ -156,6 +156,26 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://ziduri.in/products/flydiff/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://ziduri.in/products/flydiff/docs/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ziduri.in/products/flydiff/changelog/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://ziduri.in/privacy/flydiff/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://ziduri.in/about/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
